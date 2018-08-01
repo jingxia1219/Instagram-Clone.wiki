@@ -38,13 +38,13 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-# Follower 
+# Followers
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | followee_id | integer   | not null, foreign key, indexed |
 
-# Followee 
+# Followees
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
