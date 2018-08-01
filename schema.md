@@ -9,7 +9,7 @@
 | avatar_url      | string    |                                |
 | created-at      | datetime  | not null                       |
 | updated-at      | datetime  | not null                       |
-# Post
+# Posts
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
@@ -18,3 +18,11 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
+# Comments
+| column name | data type | detials                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null,primary key           |
+| author_id   | integer   | not null, indexed              |
+| post_id     | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
