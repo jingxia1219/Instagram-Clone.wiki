@@ -37,3 +37,15 @@
 | post_id     | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+
+# Follower 
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| followee_id | integer   | not null, foreign key, indexed |
+
+# Followee 
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| follower_id | integer   | not null, foreign key, indexed |
