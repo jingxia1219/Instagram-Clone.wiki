@@ -26,3 +26,12 @@
 | post_id     | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+
+# likes 
+| column name | data type | detials                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null,primary key           |
+| author_id   | integer   | not null, indexed              |
+| post_id     | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
