@@ -24,6 +24,7 @@
 | column name | data type | detials                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null,primary key           |
+| body        | text      | not null,primary key           |
 | author_id   | integer   | not null, indexed              |
 | post_id     | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
