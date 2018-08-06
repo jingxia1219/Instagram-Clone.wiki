@@ -8,7 +8,7 @@ Users can like, comment on each other's posts.
 * Users can sign up, sign in and logout
 * Users can use a demo login to try the site 
 * Users can't use certain features without logging in (post, like or comment)
-### 3.Posts  （08/09/2018，2 days)
+### 3.Posts  (CRUD) （08/09/2018，2 days)
 * Logged in Users can create posts(picture, vidoeos)
 * Users can view a list of posts 
 * Logged in users can delete their own posts
