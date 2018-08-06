@@ -17,6 +17,6 @@
 ## `likes`
 * `POST /api/posts/:post_id/likes` -like a post
 * `DELETE api/posts/:post_id/likes` -unlike a post 
-## `followings'
+## `followings`
 * `POST /api/users/:user_id` - follow a user 
 * `DELETE /api/users/:user_id` - unfollow a user
