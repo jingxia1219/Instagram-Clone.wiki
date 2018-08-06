@@ -5,9 +5,11 @@ Users can like, comment on each other's posts.
 ## 1. Hosting on Heroku
 
 ## 2.New account creation, login, and guest/demo login
-
+* Users can sign up, sign in and logout
+* Users can use a demo login to try the site 
+* Users can't use certain features without logging in (post, like or comment)
 ## 3.Posts 
-* Logged in Users can create posts 
+* Logged in Users can create posts(picture, vidoeos)
 * Users can view a list of posts 
 * Logged in users can delete their own posts
 
