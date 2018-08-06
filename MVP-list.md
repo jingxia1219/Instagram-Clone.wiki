@@ -12,14 +12,16 @@ Users can like, comment on each other's posts.
 * Logged in Users can create posts(picture, vidoeos)
 * Users can view a list of posts 
 * Logged in users can delete their own posts
-
-### 4. Likes (08/09/2018, 2 days)
+### 4. Comments ( 08/09/2018, 2 days)
+* Logged in Users can comment on posts
+* Logged in Users can comment on comment
+* Logged in Users can delete comment created by themselves
+###5. Likes (08/10/2018, 1 day)
 * Logged in users can 'like' posts 
 * The like count is displayed for each post 
-
-### 5.Dashboard and Profile (08/10/2018, 1 day) 
+### 6.Dashboard and Profile (08/11/2018, 1 day) 
 * Users have a private page consisting of users' posts and users profile bio
-### 6.Search Users  (08/11/2018, 1 day)
+### 7.Search Users  (08/12/2018, 1 day)
 * Users can search for other users through text to see that user's profile
 
-### 7.Production README (08/11/2018, 0.5 day)
+### 8.Production README (08/13/2018, 0.5 day)
