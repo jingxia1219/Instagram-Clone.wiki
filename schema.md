@@ -1,4 +1,5 @@
-# Users:
+# Database Schema
+##  `users`
 | column name     | data type | details                        | 
 |-----------------|-----------|--------------------------------|
 | id              | integer   | not null, primary key, indexed |       
@@ -13,7 +14,7 @@
 | updated-at      | datetime  | not null                       |
 * index on `username, unique: true `
 * index on `session_token, unique:true `
-# Posts
+## `Posts`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
@@ -24,7 +25,7 @@
 * author_id references `users` 
 * index on `author_id `
 
-# Comments
+## `Comments`
 | column name | data type | detials                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null,primary key           |
@@ -35,7 +36,7 @@
 | updated_at  | datetime  | not null                       |
 * author_id `references users `
 * index on `author_id `
-# likes 
+## `likes `
 | column name | data type | detials                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null,primary key           |
@@ -47,21 +48,21 @@
 * `post_id` references `posts `
 * index on `[:post_id,:user_id], unique: true `
 * index on `:user_id, unique: true `
-# Followers
+## `Followers`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | followee_id | integer   | not null, foreign key, indexed |
 * `followee_id` references users
 * index on `followee_id`
-# Followees
+## `Followees`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | follower_id | integer   | not null, foreign key, indexed |
 * `follower_id` references users
 * index on `follower_id`
-# Followings
+## `Followings`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
