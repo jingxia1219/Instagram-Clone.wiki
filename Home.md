@@ -5,3 +5,4 @@ Welcome to the Instagram-Clone wiki!
 * [MVP list](https://github.com/jingxia1219/Instagram-Clone/wiki/MVP-list)
 * [Schema](https://github.com/jingxia1219/Instagram-Clone/wiki/schema)
 * [Shape of State](https://github.com/jingxia1219/Instagram-Clone/wiki/Shape-of-State)
+* [Frontend routes and components](https://github.com/jingxia1219/Instagram-Clone/wiki/frontend-routes)
