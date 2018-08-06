@@ -70,26 +70,6 @@
       body: "Looks great!"
        }
   },
-  followers: {
-     1: {
-       id:1,
-       followee_id:2
-        },
-     2: {
-        id:2,
-        followee_id:1
-        }
-  },
-   followees:{ 
-     1:{
-       id:1,
-       follower_id:2
-       },
-     2:{
-       id:2,
-       follower_id:1
-       }  
-  },
   followings:{
      1:{
        id:1,
