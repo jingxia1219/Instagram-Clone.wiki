@@ -19,5 +19,7 @@ Users can like, comment on each other's posts.
 
 ## 5.Dashboard and Profile 
 * Users have a private page consisting of users' posts and users profile bio
+## 6.Search Users 
+* Users can search for other users through text to see that user's profile
 
-## 6.Production README
+## 7.Production README
