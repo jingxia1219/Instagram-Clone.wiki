@@ -51,20 +51,6 @@
 * `post_id` references `posts `
 * index on `[:post_id,:user_id], unique: true `
 * index on `:user_id, unique: true `
-## `Followers`
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| `id`          | integer   | not null, primary key          |
-| `followee_id` | integer   | not null, foreign key, indexed |
-* `followee_id` references users
-* index on `followee_id`
-## `Followees`
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-|` id`          | integer   | not null, primary key          |
-| `follower_id` | integer   | not null, foreign key, indexed |
-* `follower_id` references users
-* index on `follower_id`
 ## `Followings`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
