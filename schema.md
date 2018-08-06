@@ -26,16 +26,19 @@
 * index on `author_id `
 
 ## `Comments`
-| column name | data type | detials                        |
-|-------------|-----------|--------------------------------|
-| `id  `        | integer   | not null,primary key           |
-| `body `       | text      | not null,primary key           |
-| `author_id `  | integer   | not null, indexed              |
-| `post_id`     | integer   | not null, indexed, foreign key |
-| `created_at`  | datetime  | not null                       |
-| `updated_at`  | datetime  | not null                       |
+| column name | data type | detials                                     |
+|-------------|-----------|---------------------------------------------|
+| `id  `                     | integer   | not null,primary key           |
+| `body `                    | text      | not null,primary key           |
+| `parent_comment_id `       | text      | not null,primary key           |
+| `author_id `               | integer   | not null, indexed              |
+| `post_id`                  | integer   | not null, indexed, foreign key |
+| `created_at`               | datetime  | not null                       |
+| `updated_at`               | datetime  | not null                       |
 * author_id `references users `
+* parent_comment_id `references comments `
 * index on `author_id `
+* index on `parent_comment_id `
 ## `likes `
 | column name | data type | detials                        |
 |-------------|-----------|--------------------------------|
