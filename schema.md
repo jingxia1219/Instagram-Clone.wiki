@@ -12,6 +12,7 @@
 | `updated-at  `    | datetime  | not null                       |
 * index on `username, unique: true `
 * index on `session_token, unique:true `
+* index on `password_digest, unique:true `
 ## `Posts`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
