@@ -16,7 +16,7 @@ Users can like, comment on each other's posts.
 * Logged in Users can comment on posts
 * Logged in Users can comment on comment
 * Logged in Users can delete comment created by themselves
-###5. Likes (08/10/2018, 1 day)
+### 5. Likes (08/10/2018, 1 day)
 * Logged in users can 'like' posts 
 * The like count is displayed for each post 
 ### 6.Dashboard and Profile (08/11/2018, 1 day) 
