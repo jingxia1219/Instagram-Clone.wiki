@@ -16,9 +16,8 @@
         avatar_url: "http://www.gstatic.com/tv/thumb/persons/506666/506666_v9_ba.jpg"
         email:"selenagomez@gmail.com"
       }
-    }
-  },
-    posts: {
+    },
+     posts: {
       1: {
         id: 1,
         image_url: "https://scontent-sjc3-1.xx.fbcdn.net/v/t1.0-9/37547981_1739750712786802_8749961628885188608_n.jpg?_nc_cat=0&oh=238b3853efbf97d0a0fadaaf90adbb21&oe=5C01693B",
@@ -53,10 +52,7 @@
         user_id: 2
       }
     },
-  ui: {
-    loading: true/false
-  },
-  comments:{
+    comments:{
     1: {
       id:1,
       author_id:2,
@@ -81,7 +77,12 @@
        follower_id:2,
        followee_id:1
        }
-  }
+     }
+  },
+
+  ui: {
+    loading: true/false
+  },
   errors: {
     login: ["Incorrect username/password combination"],
   },
