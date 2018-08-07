@@ -23,7 +23,7 @@
       },
       2: {
         id: 2,
-        image_url: "https://scontent-sjc3-1.xx.fbcdn.net/v/t1.0-9/37500343_1738714979557042_3190035544050499584_n.jpg?_nc_cat=0&oh=ffec3058b9dcdd592b91da126f38f702&oe=5C11AA43",
+        imageUrl: "https://scontent-sjc3-1.xx.fbcdn.net/v/t1.0-9/37500343_1738714979557042_3190035544050499584_n.jpg?_nc_cat=0&oh=ffec3058b9dcdd592b91da126f38f702&oe=5C11AA43",
         authorId: 1
       },
       3: {
