@@ -83,6 +83,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
+    post: ["description can't be empty"]
   },
   session: { currentUserId: 1 }
 }
