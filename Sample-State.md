@@ -6,14 +6,12 @@
         id: 1,
         username: "jin_1219",
         bio: "Software Engineer, traveller, skateboarder",
-        avatar_url: "https://scontent-sjc3-1.xx.fbcdn.net/v/t1.0-9/37619965_1739752206119986_3752177635598270464_n.jpg?_nc_cat=0&oh=58f7b931449616f943a1fcff68d88e9b&oe=5BCB3B84",
         email:"jingxia1219@berkeley.edu",
       },
       2: {
         id: 2,
         username: "Selena Gomez",
         bio: "American singer, actress, and producer."
-        avatar_url: "http://www.gstatic.com/tv/thumb/persons/506666/506666_v9_ba.jpg"
         email:"selenagomez@gmail.com"
       }
     },
