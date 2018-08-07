@@ -8,7 +8,6 @@
 | `email`           | string    | not null, unique, indexed      |
 | `password_digest` | string    | not null                       |
 | `session_token `  | string    | not null, unique               |
-|` avatar_url`      | string    |                                |
 | `created-at `     | datetime  | not null                       |
 | `updated-at  `    | datetime  | not null                       |
 * index on `username, unique: true `
@@ -29,8 +28,8 @@
 | column name | data type | detials                                     |
 |-------------|-----------|---------------------------------------------|
 | `id  `                     | integer   | not null,primary key           |
-| `body `                    | text      | not null,primary key           |
-| `parent_comment_id `       | text      | not null,primary key           |
+| `body `                    | text      | not null                       |
+| `parent_comment_id `       | text      | not null,foreing key           |
 | `author_id `               | integer   | not null, indexed              |
 | `post_id`                  | integer   | not null, indexed, foreign key |
 | `created_at`               | datetime  | not null                       |
@@ -42,8 +41,8 @@
 ## `likes `
 | column name | data type | detials                        |
 |-------------|-----------|--------------------------------|
-| `id`          | integer   | not null,primary key           |
-| `user_id `    | integer   | not null, indexed              |
+| `id`          | integer   | not null, primary key          |
+| `user_id `    | integer   | not null, indexed, foreign key |
 | `post_id`     | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
