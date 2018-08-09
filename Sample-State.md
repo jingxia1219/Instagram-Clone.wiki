@@ -18,11 +18,13 @@
      posts: {
       1: {
         id: 1,
+        description: 'beautiful',
         authorId: 1,
       },
       2: {
         id: 2,
-        authorId: 1
+        authorId: 1,
+        description: 'beautiful',
       },
       3: {
         id: 3,
