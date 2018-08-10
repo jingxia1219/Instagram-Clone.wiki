@@ -1,6 +1,6 @@
 Welcome to the Instagram-Clone wiki!
 # Instagram Clone Design Documents
-[Instagram Clone Live](www.________.com)
+[Instagram Clone Live](https://instapic1219.herokuapp.com/#/)
 
 * [MVP list](https://github.com/jingxia1219/Instagram-Clone/wiki/MVP-list)
 * [Schema](https://github.com/jingxia1219/Instagram-Clone/wiki/schema)
