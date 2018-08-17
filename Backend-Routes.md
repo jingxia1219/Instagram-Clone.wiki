@@ -4,7 +4,7 @@
 
 ## API Endpoints 
 ### `users`
-* `GET/api/users/:user_id` -returns the user information of displayed posts and 
+* `GET/api/users/:user_id` -returns the user information of displayed posts
 * `POST/api/users ` - sign up
 ## `session`
 * `POST/api/session` -log in 
